@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CultFit</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 20px;
+            background-color: black;
+            object-fit: cover;
+            flex-wrap: wrap;
+        }
+
+        header div {
+            display: flex;
+            align-items: center;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            margin: 0px;
+            padding: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header div img {
+            height: 40px;
+            width: 120px;
+            object-fit: cover;
+        }
+
+        header ul li {
+            margin: 0 10px;
+        }
+
+        header ul img {
+            height: 20px;
+            width: 20px;
+            object-fit: cover;
+        }
+
+        header ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        header ul li a:hover {
+            color: rgb(230, 220, 220);
+        }
+
+        header ul li button {
+            background-color: black;
+            color: white;
+            padding: 5px 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .get_app_btn button {
+            border: 2px solid white;
+            border-radius: 10px;
+        }
+
+        .get_app_btn button:hover {
+            background-color: white;
+            color: black;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                padding: 15px;
+            }
+
+            header ul {
+                flex-direction: row;
+                gap: 10px;
+                padding: 0px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            header ul li {
+                margin: 0px;
+
+            }
+
+            header div img {
+                height: 30px;
+                width: 100px;
+            }
+
+            header ul img {
+                height: 20px;
+                width: 20px;
+            }
+
+            .get_app_btn button {
+                padding: 5px 10px;
+                font-size: 15px;
+            }
+        }
+
+        .sub-nav {
+            display: flex;
+            justify-content: center;
+            background-color: rgb(59, 57, 57);
+            padding: 15px;
+        }
+
+        .sub-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .sub-nav ul li a {
+            text-decoration: none;
+            color: rgb(149, 147, 147);
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        @media (max-width: 600px) {
+            .sub-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .sub-nav ul li a {
+                font-size: 15px;
+            }
+
+            .sub-nav {
+                padding: 10px;
+            }
+        }
+
+        .Sale {
+            text-align: center;
+            background-color: rgb(13, 13, 100);
+            color: white;
+            margin: 0px;
+            padding: 40px;
+        }
+
+        .Sale img {
+            width: 100%;
+            height: 50vh;
+            object-fit: cover;
+        }
+
+        .sale-tagline {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .sale-tagline h1 {
+            font-size: 48px;
+            margin: 10px 0;
+        }
+
+        .sale-tagline h2 {
+            font-size: 35px;
+            margin: 10px 0;
+            background-color: rgb(233, 74, 113);
+            width: fit-content;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .sale-tagline h3 {
+            font-size: 20px;
+        }
+
+        .Sale button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 20px;
+            background-color: white;
+            color: rgb(233, 74, 113);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .Sale button:hover {
+            background-color: rgb(233, 74, 113);
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            .Sale {
+                padding: 20px 10px;
+            }
+
+            .Sale img {
+                height: 30vh;
+                object-fit: cover;
+            }
+
+            .sale-tagline h1 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            .sale-tagline h2 {
+                font-size: 15px;
+                padding: 5px 10px;
+            }
+
+            .sale-tagline h3 {
+                font-size: 15px;
+                text-align: center;
+                margin: 5px 0;
+                padding: 0 10px;
+            }
+
+            .Sale button {
+                font-size: 15px;
+                padding: 5px 15px;
+                margin-top: 15px;
+            }
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 10px;
+            background-color: black;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .features div {
+            text-align: center;
+            color: white;
+        }
+
+        .features div img {
+            height: 100px;
+            width: 100px;
+            object-fit: cover;
+        }
+
+        .features div h2 {
+            font-size: 24px;
+            margin: 5px 0;
+        }
+
+        .features div h3 {
+            font-size: 18px;
+            color: gray;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px 10px;
+            background-color: black;
+        }
+
+        .cards img {
+            width: 400px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid gray;
+        }
+
+        .card1,
+        .card2 {
+            cursor: pointer;
+        }
+
+        .card1:hover,
+        .card2:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+        }
+
+        @media (max-width: 600px) {
+
+            .features {
+                flex-direction: column;
+                gap: 25px;
+                padding: 40px 10px;
+            }
+
+            .features div img {
+                height: 70px;
+                width: 70px;
+            }
+
+            .features div h2 {
+                font-size: 20px;
+            }
+
+            .features div h3 {
+                font-size: 15px;
+            }
+
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+                padding: 20px 10px;
+            }
+
+            .cards img {
+                width: 90%;
+                height: auto;
+                max-width: 350px;
+            }
+
+            .card1:hover,
+            .card2:hover {
+                transform: scale(1.03);
+            }
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: black;
+            color: white;
+            padding: 40px 20px;
+            gap: 10px;
+            height: 50vh;
+        }
+
+        footer .about img {
+            height: 50px;
+            width: 120px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        footer .about h3 {
+            font-size: 18px;
+            line-height: 1.5;
+            color: gray;
+        }
+
+        footer .links ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+        }
+
+        footer .links ul li a {
+            text-decoration: none;
+            color: gray;
+            font-size: 16px;
+        }
+
+        footer .links ul li a:hover {
+            color: white;
+        }
+
+        .download-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .download-buttons img {
+            height: 40px;
+            width: 140px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .download-buttons img:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+        }
+
+        @media (max-width: 700px) {
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+                height: auto;
+                padding: 40px 20px;
+            }
+
+            footer .about img {
+                height: 40px;
+                width: 100px;
+            }
+
+            footer .about h3 {
+                font-size: 15px;
+            }
+
+            footer .links ul {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            footer .links ul li a {
+                font-size: 15px;
+            }
+
+            .download-buttons {
+                flex-direction: row;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .download-buttons img {
+                width: 120px;
+                height: 40px;
+            }
+        }
+
+        .plans {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 10px;
+            background-color: black;
+            flex-wrap: wrap;
+        }
+
+        .plans .plans-card1,
+        .plans .plans-card2,
+        .plans .plans-card3 {
+            border: 1px solid rgb(63, 62, 62);
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .plans div p {
+            text-align: center;
+            color: white;
+        }
+
+        .plans .discounted-price {
+            text-decoration: line-through;
+            color: gray;
+            font-size: 20px;
+        }
+
+        .plans ul {
+            list-style: none;
+            margin: 20px 0;
+            padding: 0;
+        }
+
+        .plans ul li {
+            margin: 10px 0;
+            color: white;
+            font-size: 16px;
+        }
+        .plans ul li:hover {
+            color: orange;
+        }
+        .plans button {
+            background-color: white;
+            color: orange;
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .plans button:hover {
+            background-color: orange;
+            color: white;
+        }
+
+        .plans .price h1 {
+            font-size: 48px;
+            margin: 0;
+        }   
+
+        .plans .price h2 {
+            font-size: 20px;
+            margin: 0;
+        }       
+
+        .plans .price p {
+            margin: 10px 0;
+            color: white;
+        }
+        .plans .price {
+            text-align: center;
+        }
+        .price {
+            display: flex;
+            align-items: center;    
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="cult_fit_logo.png" alt="Logo">
+        </div>
+        <ul>
+            <li><a href="#">FITNESS</a></li>
+            <li><a href="#">STORE</a></li>
+        </ul>
+        <ul>
+            <li class="get_app_btn"><button>GET APP</button></li>
+            <li><button><img src="my_account_icon.png" alt="MY_ACCOUNT_ICON"></button></li>
+            <li><button><img src="shopping_cart.png" alt="CART_ICON"></button></li>
+        </ul>
+    </header>
+    <section class="sub-nav">
+        <ul>
+            <li><a href="#">cultpass ELITE</a></li>
+            <li><a href="#">cultpass HOME</a></li>
+            <li><a href="#">cult Transform</a></li>
+            <li><a href="#">Bootcamp</a></li>
+            <li><a href="#">Transform Plus</a></li>
+        </ul>
+    </section>
+    <section class="Sale">
+        <img src="cult-fit_sale_img.png" alt="Banner Image">
+        <div class="sale-tagline">
+            <div>
+                <h2>THE FINAL CALL TO SAVE BIG</h2>
+            </div>
+            <div>
+                <h1>60% OFF on cultpass</h1>
+            </div>
+            <div>
+                <h3>WORKOUT IN GROUP CLASSES, GYMS & AT-HOME</h3>
+            </div>
+        </div>
+        <button>TRY FOR FREE</button>
+    </section>
+    <section class="features">
+        <div>
+            <img src="play icon.png" alt="Play Icon">
+            <h2>Buy Now</h2>
+            <h3>start anytime</h3>
+        </div>
+        <div>
+            <img src="run man.png" alt="Run Man Icon">
+            <h2>Pause</h2>
+            <h3>pack anytime</h3>
+        </div>
+        <div>
+            <img src="safety .png" alt="Safety Icon">
+            <h2>Safest</h2>
+            <h3>gyms in town</h3>
+        </div>
+        <div>
+            <img src="emi.png" alt="EMI Icon">
+            <h2>No-Cost</h2>
+            <h3>EMI available</h3>
+        </div>
+    </section>
+    <section class="cards">
+        <div class="card1">
+            <img src="card1.png" alt="Card 1">
+        </div>
+        <div class="card2">
+            <img src="cARD2.png" alt="Card 2">
+        </div>
+    </section>
+    <section class="plans">
+        <div class="plans-card1">
+            <div class="price">
+                <p>
+                    <h1>12</h1>
+                    <h2>MONTHS</h2>
+                </p>
+                <p>
+                <span class="discounted-price">₹45550</span>
+                <h2>+ 1742 per month</h2>
+                </p>
+            </div>
+            <ul>
+                <li>+ Get FREE 2 months extension</li>
+                <li>+ Extra ₹500 off applied.</li>
+                <li>+ 45 days of membership pause</li>
+                <li>+ Access 5 sessions in other cities</li>
+                <li>+ 1000+ online workout hours</li>
+                <li>+ 15% OFF* on cult activewear</li>
+            </ul>
+            <button>BUY NOW</button>
+        </div>
+        <div class="plans-card2">
+            <div class="price">
+                <p>
+                <h1>6</h1>
+                <h2>MONTHS</h2>
+                </p>
+                <p>
+                    <span class="discounted-price">₹23550</span>
+
+                <h2>+ 2607 per month</h2>
+                </p>
+            </div>
+            <ul class="features">
+                <li>+ Get FREE 1.5 months extension</li>
+                <li>+ Extra ₹500 off applied.</li>
+                <li>+ 25 days of membership pause</li>
+                <li>+ Access 5 sessions in other cities</li>
+                <li>+ 1000+ online workout hours</li>
+                <li>+ 15% OFF* on cult activewear</li>
+            </ul>
+            <button>BUY NOW</button>
+        </div>
+        <div class="plans-card3">
+            <div class="price">
+                <p>
+                <h1>12</h1>
+                <h2>MONTHS</h2>
+                </p>
+                <p>
+                    <span class="discounted-price">₹17550</span>
+
+                <h2>+ 3973 per month</h2>
+                </p>
+            </div>
+            <ul class="features">
+                <li>+ Get FREE 1 months extension</li>
+                <li>+ Extra ₹500 off applied.</li>
+                <li>+ 10 days of membership pause</li>
+                <li>+ Access 5 sessions in other cities</li>
+                <li>+ 1000+ online workout hours</li>
+                <li>+ 15% OFF* on cult activewear</li>
+            </ul>
+            <button>BUY NOW</button>
+        </div>
+    </section>
+    <footer>
+        <div class="about">
+            <img src="cult_fit_logo.png" alt="Logo">
+            <h3>At cult.fit, we make group workouts fun, daily food <br>
+                healthy & tasty, mental fitness easy with yoga & <br>
+                meditation, Medical & lifestyle care hassle-free.<br>
+                #BeBetterEveryDay
+            </h3>
+        </div>
+        <div class="links">
+            <ul>
+                <li><a href="#">cult.fit for business</a></li>
+                <li><a href="#">cult.fit franchise</a></li>
+                <li><a href="#">corporate partnerships</a></li>
+                <li><a href="#">cult pass network</a></li>
+                <li><a href="#">t&c for business</a></li>
+                <li><a href="#">partner.fit</a></li>
+                <li><a href="#">blogs</a></li>
+                <li><a href="#">security</a></li>
+                <li><a href="#">contact us</a></li>
+                <li><a href="#">privacy policy</a></li>
+                <li><a href="#">cult bmi calculator</a></li>
+                <li><a href="#">terms & conditions</a></li>
+            </ul>
+        </div>
+        <div class="download-buttons">
+            <a href="#"><img src="googleplay.jpg" alt="Google Play Store"></a>
+            <a href="#"><img src="Apple_store.jpg" alt="Apple Play Store"></a>
+        </div>
+    </footer>
+</body>
+
+</html>
